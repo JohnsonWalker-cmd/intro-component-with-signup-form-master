@@ -1,3 +1,7 @@
+:root {
+  --color-soft-red: hsl(0, 100%, 74%);
+}
+
 *{
   margin: 0;
   padding: 0;
@@ -9,7 +13,7 @@ body{
   background-image: url("./images/bg-intro-desktop.png");
   background-size: cover;
   background-repeat: no-repeat;
-  background-color: hsl(0, 100%, 74%);
+  background-color: var(--color-soft-red);
 }
 
 main{
@@ -61,7 +65,7 @@ main{
 }
 .form-wrapper{
   background-color: white;
-  padding: 1.8rem 1.8rem;
+  padding: 1.8rem;
   border-radius: 5px;
 }
 .claim-trial_form{
@@ -105,7 +109,7 @@ input.error {
 }
 
 .error-msg {
-  color: hsl(0, 100%, 74%);
+  color: var(--color-soft-red);
   font-size: 0.6rem;
   font-style: italic;
   margin-top: 0.2rem;
@@ -152,7 +156,7 @@ input.error {
     font-size: 0.8rem;
   }
   .tnc a{
-    color: hsl(0, 100%, 74%);
+    color: var(--color-soft-red);
   }
   .claim-btn{
     font-size: 0.8rem;
